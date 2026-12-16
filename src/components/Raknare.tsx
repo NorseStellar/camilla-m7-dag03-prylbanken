@@ -15,9 +15,11 @@ export default function Raknare() {
 
          <button onClick={() => setAntal(antal + 1)}>Plus</button>
 
-         <button onClick={() => setAntal(antal - 1)}>Minus</button>
+         <button onClick={() => setAntal(antal - 1)} disabled={antal === 0}>
+            Minus
+         </button>
 
-         <button onClick={() => setAntal(0)}></button>
+         <button onClick={() => setAntal(0)}>Nollställ</button>
       </div>
    );
 }
